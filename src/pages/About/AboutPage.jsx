@@ -12,21 +12,21 @@ const AboutPage = () => {
               imageSrc: "/images/About.png",
               title: "Introduction",
               header: "Ron Cedric B. Geronimo",
-              subheader: "Frontend Web Developer / 3D Web Developer",
+              subheader: "Frontend Developer / 3D Web Developer / Software Engineer",
               content: [
                 "Bachelor of Science in Computer Science | Intelligent Systems",
                 "De La Salle University - Dasmariñas | 2021-2025 ",
-                "I am an aspiring Frontend Web Developer with a strong foundation in core disciplines of frontend web development, including responsive layouts, semantic HTML, CSS architecture, component design, and performance optimization. I also specialize in creating immersive 3D web experiences using modern frontend technologies. I strive to build responsive, interactive interfaces that prioritize performance and user experience.",
-                "I develop projects using React, Three.js, HTML, CSS, JavaScript, GSAP, and other frontend technologies. In addition, I have experience in backend development, artificial intelligence, and data science, with proficiency in Python and PHP.",
-                "Currently, I am seeking opportunities to enhance my skills further and contribute to projects that push the boundaries of interactive web design. Similarly, I am continuously working towards becoming a developer who values clean code, intuitive design, and meaningful user experiences.",
+                "I am a Frontend Developer and Software Engineer with a strong foundation in modern frontend development and a passion for creating responsive, interactive, and user-centered web experiences. I specialize in building clean, maintainable interfaces with a focus on performance, usability, and meaningful user experiences. I also have a particular interest in interactive and 3D web development.",
+                "I develop projects using React, Next.js, TypeScript, JavaScript, HTML, CSS, SASS, Bootstrap, Three.js, React Three Fiber, Drei, GSAP, and other modern frontend technologies. I'm also knowledgeable in backend development and software engineering, working with technologies such as Python, PHP, Laravel, and C#, as well as scientific computing and data analysis using NumPy, Pandas, SciPy, and Matplotlib. Alongside development, I use Blender and Figma for 3D modeling, visual design, wireframing, and interface planning.",
+                "Currently, I am seeking opportunities to gain professional experience, contribute to real-world projects, and continue developing my skills as a frontend developer and software engineer. I am passionate about continuous learning and building effective web applications with clean code, intuitive interfaces, and seamless user experiences. I continuously explore new technologies and approaches to make web applications more engaging, maintainable, and impactful.",
               ],
               variant: "profile",
-              resumeHref: "/Geronimo_Resume.pdf",
+              resumeHref: "/RonCedricGeronimo_Resume.pdf",
             },
             {
               imageSrc: "/images/About2.png",
               content: [
-                "Web development is not a one-man job, it requires a collaboration effort to achieve success. That is why, when working in a team, I take an interdependent and active approach, which is contributing ideas while keeping open to feedback and fresh ideas. More importantly, I approach development with a focus on problem-solving, clarity, and continuous improvement. This ensures that each solution I contribute is both efficient and maintainable. When facing challenges such as bugs, tight deadlines, or differing opinions, it is very important for me to remain adaptable and focused on solutions because it allows me to concentrate on resolving issues and keep the team aligned. Through collaboration, I have learned the importance of teamwork, effective communication, and the ability to grow by learning from others' experiences and insights."
+                "Web development and software development is not a one-man job, it requires a collaboration effort to achieve success. That is why, when working in a team, I take an interdependent and active approach, which is contributing ideas while keeping open to feedback and fresh ideas. More importantly, I approach development with a focus on problem-solving, clarity, and continuous improvement. This ensures that each solution I contribute is both efficient and maintainable. When facing challenges such as bugs, tight deadlines, or differing opinions, it is very important for me to remain adaptable and focused on solutions because it allows me to concentrate on resolving issues and keep the team aligned. Through collaboration, I have learned the importance of teamwork, effective communication, and the ability to grow by learning from others' experiences and insights."
               ],
             },
             {
