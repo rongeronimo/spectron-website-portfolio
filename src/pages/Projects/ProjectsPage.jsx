@@ -29,6 +29,24 @@ const ProjectsPage = () => {
             ],
           },
           {
+            imageSrc: "/images/Zovatto.png",
+            title: "Zovatto",
+            subheader: "React   ·   Tailwind CSS  ·   MongoDB  ·   Express.js   ·   Node.js",
+            content: [
+              "Zovatto is a mock full-stack e-commerce platform for a fashion brand, built as three independently deployed apps: a customer storefront, an admin dashboard and a REST API. Shoppers can browse, filter, sort and search the collection, pick sizes from product galleries, keep a cart that syncs to their account, and check out with Stripe, PayPal or cash on delivery. Admins use a separate dashboard to add products with up to four Cloudinary-hosted images, remove products, and move orders from Order Placed to Delivered. The front end uses React 19, Vite, Tailwind CSS 4 and React Router 7. The back end uses Node.js, Express 5 and MongoDB (Mongoose), with JWT authentication, bcrypt-hashed passwords and server-side PayPal payment capture. All three apps are deployed on Vercel.",
+            ],
+            buttons: [
+              {
+                label: "Website",
+                href: "https://zovatto.vercel.app/",
+              },
+              {
+                label: "GitHub",
+                href: "https://github.com/rongeronimo/zovatto",
+              },
+            ],
+          },
+          {
             imageSrc: "/images/VietRestaurant.png",
             title: "Nhà Hàng",
             subheader: "React   ·   TypeScript  ·   Next.js  ·   Bootstrap   ·   GLightbox  ·   Swiper",
